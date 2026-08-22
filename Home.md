@@ -18,8 +18,8 @@ To get started you'll need to craft **2** items.
 To enchant **The One Sword** you first want to place **The Suggestion Infuser** somewhere in the world and right-click it to open the UI.  
 You should see one empty item slot to the left and an empty list to the right. Put **The One Sword** in the empty item slot to the left.
 
-<img width="480" align="center" alt="the Suggestion Infuser U.I." src="https://github.com/user-attachments/assets/7338f0a2-16c6-4cc6-99d6-65df9a4ac724" />
-<img width="480" align="center" alt="the Suggestion Infuser U.I. with The One Sword" src="https://github.com/user-attachments/assets/73f0309a-e574-4cb7-9129-f4c0361adf87" />
+<img width="440" align="center" alt="the Suggestion Infuser U.I." src="https://github.com/user-attachments/assets/7338f0a2-16c6-4cc6-99d6-65df9a4ac724" />
+<img width="440" align="center" alt="the Suggestion Infuser U.I. with The One Sword" src="https://github.com/user-attachments/assets/73f0309a-e574-4cb7-9129-f4c0361adf87" />
 
 You should now see a lot more entries in the list to the right.  
 To enchant **The One Sword** with any suggestion, simply left-click the suggestion you'd like to infuse in to **The One Sword**.
