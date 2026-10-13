@@ -32,21 +32,21 @@ If you put all available suggestions on **The One Sword** the text "No tweaks" w
 There are **16** unique suggestions for **The One Sword**.
 
 * [**Stampede**](./Tweaks#stampede) - Mobs you hit burst into a herd of baby mooshrooms.
-* **Damage Stack** - Every kill permanently boosts your attack damage.
-* **Hanami** - Instantly kills the target and grows a cherry tree where it died.
-* **Resonance** - A sonic boom that chains from mob to mob, again and again.
-* **Green Door** - A mysterious green door appears wherever you get a kill.
-* **Geode** - Kills bury the spot in a randomly-sized amethyst geode.
-* **Beam** - Hold right-click to fire a continuous explosive beam.
-* **Damage Dealer** - Announces your damage in chat on every hit.
-* **Shadow Arc** - Swing for a shadow cone; right-click to launch an exploding shadow projectile.
-* **Asteroid** - Calls down an asteroid that slams your target, digging underground to reach it if needed.
-* **37.185 Cows** - Every hit spawns 37 cows and one very confused fraction of a cow.
-* **Geode Touch** - Left-click any block to turn it into amethyst and crystals.
-* **Crystallization** - Hit mobs slowly crystallize, taking damage until they suffocate and shatter.
-* **Evil Laughter** - Every hit plays an ominous evil laugh.
-* **Shatter** - The sword bursts into a storm of amethyst shards, then reforms.
-* **Curse of Amethyst** - Turns whatever you hit, mob or player, into living amethyst for a while.
+* [**Damage Stack**](./Tweaks#damage-stack) - Every kill permanently boosts your attack damage.
+* [**Hanami**](./Tweaks#hanami) - Instantly kills the target and grows a cherry tree where it died.
+* [**Resonance**](./Tweaks#resonance) - A sonic boom that chains from mob to mob, again and again.
+* [**Green Door**](./Tweaks#green-door) - A mysterious green door appears wherever you get a kill.
+* [**Geode**](./Tweaks#geode) - Kills bury the spot in a randomly-sized amethyst geode.
+* [**Beam**](./Tweaks#beam) - Hold right-click to fire a continuous explosive beam.
+* [**Damage Dealer**](./Tweaks#damage-dealer) - Announces your damage in chat on every hit.
+* [**Shadow Arc**](./Tweaks#shadow-arc) - Swing for a shadow cone; right-click to launch an exploding shadow projectile.
+* [**Asteroid**](./Tweaks#asteroid) - Calls down an asteroid that slams your target, digging underground to reach it if needed.
+* [**37.185 Cows**](./Tweaks#37185-cows) - Every hit spawns 37 cows and one very confused fraction of a cow.
+* [**Geode Touch**](./Tweaks#geode-touch) - Left-click any block to turn it into amethyst and crystals.
+* [**Crystallization**](./Tweaks#crystallization) - Hit mobs slowly crystallize, taking damage until they suffocate and shatter.
+* [**Evil Laughter**](./Tweaks#evil-laughter) - Every hit plays an ominous evil laugh.
+* [**Shatter**](./Tweaks#shatter) - The sword bursts into a storm of amethyst shards, then reforms.
+* [**Curse of Amethyst**](./Tweaks#curse-of-amethyst) - Turns whatever you hit, mob or player, into living amethyst for a while.
 
 You can use as many of these together as you want! The stacking effects are insane when all combined.
 
