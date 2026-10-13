@@ -1,2 +1,3 @@
-modrinth.com/mod/one-item-knarfy can no longer be found on Modrinth. A snapshot from August 15th 2026 can be found on <a href="https://web.archive.org/web/20260815211600/https://modrinth.com/mod/one-item-knarfy" target="_blank">The Wayback Machine</a>  
+modrinth.com/mod/one-item-knarfy can no longer be found on Modrinth because "*The mod is unfortunately no longer available for download! Had a few too many crashes* 😅".  
+A snapshot from August 15th 2026 can be found on <a href="https://web.archive.org/web/20260815211600/https://modrinth.com/mod/one-item-knarfy" target="_blank">The Wayback Machine</a>  
 or you can download the mod from <a href="https://github.com/Nobodyasidentity/oneitem-reconstructed/releases" target="_blank">releases</a>.
