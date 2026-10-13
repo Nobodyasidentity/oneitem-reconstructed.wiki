@@ -31,7 +31,7 @@ If you put all available suggestions on **The One Sword** the text "No tweaks" w
 ## Suggestions / Tweaks
 There are **16** unique suggestions for **The One Sword**.
 
-* **Stampede** - Mobs you hit burst into a herd of baby mooshrooms.
+* [**Stampede**](./Tweaks#stampede) - Mobs you hit burst into a herd of baby mooshrooms.
 * **Damage Stack** - Every kill permanently boosts your attack damage.
 * **Hanami** - Instantly kills the target and grows a cherry tree where it died.
 * **Resonance** - A sonic boom that chains from mob to mob, again and again.
